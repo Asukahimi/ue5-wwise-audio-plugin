@@ -1,0 +1,8 @@
+event_id,event_name,soundbank,wav_path,wwise_folder,category,package_tier,language,max_voices,loop,notes
+SFX_0001,Play_Hero_Slash,SB_Combat,wavs/hero_slash.wav,\Combat\Player,SFX,A_Core,SFX,4,false,Hero sword slash
+SFX_0002,Play_Hero_Jump,SB_Combat,wavs/hero_jump.wav,\Combat\Player,SFX,A_Core,SFX,3,false,Hero jump vocal/cloth
+ENV_0001,Play_Rain_Light,SB_Env,wavs/rain_light.wav,\Environment\Weather,ENV,A_Core,SFX,2,true,Light ambient rain loop
+BGM_0001,Play_Town_Night,SB_BGM,wavs/town_night.wav,\Music\Town,BGM,A_Core,SFX,1,true,Night town BGM loop
+VO_0001,Play_NPC_Greet_ZH,SB_VO_ZH,wavs/npc_greet_zh.wav,\Voice\NPC,VO,B_DLC,zh-CN,2,false,NPC greeting line (zh-CN)
+VO_0002,Play_NPC_Greet_JA,SB_VO_JA,wavs/npc_greet_ja.wav,\Voice\NPC,VO,B_DLC,ja-JP,2,false,NPC greeting line (ja-JP)
+UI_0001,Play_UI_Click,SB_UI,wavs/ui_click.wav,\UI\Common,UI,A_Core,SFX,2,false,Standard UI confirm click

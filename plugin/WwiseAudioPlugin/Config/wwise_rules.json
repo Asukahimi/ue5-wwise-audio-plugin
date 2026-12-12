@@ -1,0 +1,62 @@
+{
+  "version": "1.2.0",
+  "ui_language": "zh",
+  "waapi": {
+    "url": "http://127.0.0.1:8090/waapi",
+    "ws_url": "ws://127.0.0.1:8080/waapi",
+    "timeout_sec": 10.0,
+    "root_actor_mixer": "\\Containers\\Default Work Unit",
+    "root_events": "\\Events\\Default Work Unit",
+    "root_soundbanks": "\\SoundBanks\\Default Work Unit"
+  },
+  "required_columns": [
+    "event_id",
+    "event_name",
+    "soundbank",
+    "wav_path",
+    "wwise_folder",
+    "category",
+    "package_tier",
+    "language",
+    "max_voices",
+    "loop"
+  ],
+  "patterns": {
+    "event_id": "^[A-Z]{2,5}_[0-9]{4,}$",
+    "event_name": "^(Play|Stop|Pause|Resume)_[A-Za-z0-9_]+$",
+    "soundbank": "^SB_[A-Za-z0-9_]+$",
+    "wwise_folder": "^\\\\[A-Za-z0-9_ \\\\]+$"
+  },
+  "allowed_categories": [
+    "BGM",
+    "SFX",
+    "UI",
+    "VO",
+    "ENV",
+    "FOOTSTEP"
+  ],
+  "allowed_package_tiers": [
+    "A_Core",
+    "B_DLC",
+    "C_Optional"
+  ],
+  "allowed_languages": [
+    "SFX",
+    "English(US)",
+    "zh-CN",
+    "en-US",
+    "ja-JP",
+    "ko-KR",
+    "fr-FR",
+    "de-DE"
+  ],
+  "voice_budget": {
+    "warn_per_event": 8,
+    "max_per_event": 16,
+    "total_concurrent_hint": 50
+  },
+  "wav_rules": {
+    "allowed_extensions": [".wav"],
+    "max_size_mb": 20.0
+  }
+}

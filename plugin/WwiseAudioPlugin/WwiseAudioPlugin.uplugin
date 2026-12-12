@@ -1,0 +1,23 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.2.0",
+  "FriendlyName": "Wwise Audio Plugin",
+  "Description": "Bilingual (ZH/EN) UE5 Wwise Audio Plugin powered by zero-dependency WAAPI HTTP: live connection explorer, one-click SoundBank generation, manifest validation, batch import, TTS placeholder VO, and UE DataTable CSV export.",
+  "Category": "Technical Design / Audio Plugin",
+  "CreatedBy": "Asukahimi",
+  "CreatedByURL": "https://github.com/Asukahimi",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "Installed": false,
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    }
+  ]
+}

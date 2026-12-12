@@ -1,0 +1,6 @@
+event_id,event_name,soundbank,wav_path,wwise_folder,category,package_tier,language,max_voices,loop,notes
+SFX_0001,Play_Hero_Slash,SB_Combat,wavs/hero_slash.wav,\Combat\Player,SFX,A_Core,SFX,4,false,Normal hero sword slash
+SFX_0001,Play_Hero_Slash,SB_Combat,wavs/hero_slash.wav,\Combat\Player,SFX,A_Core,SFX,4,false,Intentional duplicate ID and name
+bad_id,Hero_Jump_NoPrefix,combat_bank,wavs/missing_file.wav,\Combat\Player,SFX,A_Core,SFX,20,false,Intentional bad naming missing wav and over voice budget
+ENV_0002,Play_Rain_Light,SB_Env,../outside_secret.wav,\Environment\Weather,ENV,Z_Unknown,jp-JP,6,true,Intentional path traversal invalid tier and language
+UI_0003,Play_UI_Click,SB_UI,wavs/ui_click.wav,\UI\Common,UI,A_Core,SFX,2,false,Valid UI click
