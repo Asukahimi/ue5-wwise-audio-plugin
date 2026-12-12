@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 tts_placeholder.py
-致敬 ak-brodrigue/waapi-python-tools 的临时占位语音生成工具。
+临时占位语音生成工具。
 
 策划/音频在正式配音进棚前，可将台词文本（如 Notes / Manifest 文本）快速合成为临时 .wav 文件：
 - Windows 优先调用 PowerShell System.Speech.Synthesis (零第三方依赖)
